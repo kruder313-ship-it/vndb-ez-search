@@ -1,4 +1,4 @@
-# vndb-ez-earch
+# vndb-ez-search
 
 一个单文件、零依赖的 VNDB 视觉小说搜索工具。直接用浏览器打开 `vndb-search.html` 即可使用，无需登录、无需构建、无需后端。
 
